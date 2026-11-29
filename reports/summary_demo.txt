@@ -1,0 +1,19 @@
+STOCK MARKET SIMULATOR - SUMMARY REPORT
+=============================================
+User          : demo
+Market Date   : 2026-01-15
+Cash Balance  : Rs 97491.55
+Invested      : Rs 2508.45
+Current Value : Rs 2508.45
+Profit / Loss : Rs 0.0 (0.0%)
+Account Value : Rs 100000.0
+Total Trades  : 1
+
+HOLDINGS
+---------------------------------------------
+AST | Qty: 5 | Avg: 501.69 | Now: 501.69 | P/L: 0.0 (0.0%)
+
+RISK CHECK
+---------------------------------------------
+WARNING: AST is 100.0% of portfolio (limit 40%).
+WARNING: Sector Tech is 100.0% of portfolio (limit 40%).
