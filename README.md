@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/logo.jpg" alt="Stock Market Simulator Logo" width="180" />
+
 # Stock Market Simulator
 
 ### Modular Console-Based Virtual Trading & Quantitative Analysis Engine
@@ -135,6 +137,8 @@ stock-market-simulator/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml                  # Cross-platform CI (Ubuntu/Windows, Python 3.10-3.12)
+├── assets/
+│   └── logo.jpg                    # Project logo
 ├── data/
 │   ├── stocks.csv                  # Listed equities (symbol, company, sector)
 │   ├── prices.csv                  # Historical & simulated daily prices (YYYY-MM-DD)
