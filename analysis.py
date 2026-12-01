@@ -170,6 +170,6 @@ def save_summary_report(username):
         lines.append(warning)
 
     path = os.path.join("reports", "summary_" + username + ".txt")
-    with open(path, "w", encoding="utf-8") as f:
+    with open(path, "w") as f:
         f.write("\n".join(lines) + "\n")
     return path
