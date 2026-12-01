@@ -12,7 +12,6 @@
 [![CI](https://github.com/ishangupta1412/stock-market-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/ishangupta1412/stock-market-simulator/actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/tests-9%20passed-10b981.svg?style=flat-square&logo=python&logoColor=white)](./test_project.py)
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-3776ab.svg?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![Dependencies](https://img.shields.io/badge/dependencies-zero%20(stdlib%20only)-0f172a.svg?style=flat-square)](./README.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](./LICENSE)
 
 <br/>
