@@ -21,6 +21,7 @@
 [**Core Algorithms**](#core-engineering--algorithms) &nbsp;•&nbsp;
 [**CLI Reference**](#cli-menu-reference) &nbsp;•&nbsp;
 [**Project Structure**](#project-structure) &nbsp;•&nbsp;
+[**Tech Stack**](#technologies--tech-stack) &nbsp;•&nbsp;
 [**Quickstart**](#quickstart--testing) &nbsp;•&nbsp;
 [**Contributing**](./CONTRIBUTING.md)
 
@@ -156,6 +157,27 @@ stock-market-simulator/
 ├── CONTRIBUTING.md                 # Architecture & contribution guidelines
 ├── LICENSE                         # MIT License
 └── README.md
+```
+
+---
+
+## Technologies & Tech Stack
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="65" alt="Python" />
+  &nbsp;&nbsp;
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/3fb2cdf6-8920-462e-87a4-95af376418aa" width="65" alt="Windows Terminal" />
+  &nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="65" alt="VS Code" />
+</p>
+
+```text
+Core Language         Python 3.10+ (Standard Library Only)
+Data Persistence      CSV Relational Storage (csv.DictReader / csv.writer)
+Trading Engine        Validate-First Order Execution, Weighted Avg Cost Basis
+Quantitative Logic    5-Day vs. 10-Day SMA Crossover, Volatility, 40% Risk Rule
+CLI & Reporting       Interactive Console Menu, TXT Account Summary Export
+Testing & CI          Unittest (9/9 Isolated Tests), GitHub Actions (Py 3.10–3.12)
 ```
 
 ---
